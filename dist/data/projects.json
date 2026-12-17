@@ -1,24 +1,5 @@
 [
   {
-    "name": "D·PER",
-    "description": "Site vitrine d'une startup concevant des drones à mission sociale et environnementale.",
-    "technos": [
-      "HTML5",
-      "CSS3",
-      "Sass",
-      "JavaScript",
-      "TypeScript",
-      "React.js",
-      "Next.js",
-      "Node.js",
-      "Express.js",
-      "Git"
-    ],
-    "image": "dper-drone.png",
-    "github": null,
-    "website": "https://www.dper-drone.com"
-  },
-  {
     "name": "dieteticienne-34.fr",
     "description": "Site vitrine d'une diététicienne-nutritionniste.",
     "technos": [
