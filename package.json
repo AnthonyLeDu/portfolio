@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/AnthonyLeDu/portfolio#readme",
   "devDependencies": {
-    "eslint": "^8.34.0",
-    "eslint-config-airbnb": "^19.0.4"
+    "eslint": "^10.17.0",
+    "eslint-config-airbnb": "^17.1.1"
   }
 }
